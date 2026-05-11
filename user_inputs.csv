@@ -1,0 +1,26 @@
+Timestamp,Name,Waist,Full Length,Shoulder,Sleeve Length,Sleeve Round,Mid Bust,Upper Bust,Lower Bust,Armhole Width,Seam Allowance,Blouse Type,Sweetheart Depth,V Neck Depth,Predicted Body Type,PDF Filename
+2026/03/03_12:00:17,Anuja,72.0,38.0,34.0,22.0,28.0,88.0,84.0,80.0,36.0,1.5,V Neck,,9.89,Inverted Triangle,Blouse_Pattern2026/03/03_12:00:17.pdf
+2026/03/03_12:07:46,Kanishka,68.0,36.0,32.0,20.0,26.0,84.0,80.0,80.0,34.0,1.5,Sweetheart Neck,10.0,,Inverted Triangle,Blouse_Pattern2026/03/03_12:07:46.pdf
+2026/03/03_12:09:15,Meera,90.0,40.0,36.0,24.0,32.0,100.0,96.0,92.0,40.0,1.5,Princess Cut,,,Inverted Triangle,Blouse_Pattern2026/03/03_12:09:15.pdf
+2026/03/03_12:20:22,Rithika,75.0,35.0,31.0,18.0,24.0,92.0,88.0,74.0,32.0,1.5,Simple Blouse,,,Hourglass,Blouse_Pattern2026/03/03_12:20:22.pdf
+2026/03/03_12:27:09,Curina,100.0,37.0,33.0,21.0,27.0,85.0,86.0,82.0,35.0,1.5,Sweetheart Neck,9.8,,Apple,Blouse_Pattern2026/03/03_12:27:09.pdf
+2026/03/07_14:48:55,Helan ,70.0,36.0,32.0,26.0,22.0,80.0,82.0,83.0,14.0,1.5,V Neck,,12.1,Inverted Triangle,Blouse_Pattern2026/03/07_14:48:55.pdf
+2026/03/17_14:47:30,Bella,88.0,40.0,14.0,22.0,32.0,96.0,94.0,100.0,36.0,1.5,V Neck,,13.03,Rectangle,Blouse_Pattern2026/03/17_14:47:30.pdf
+2026/03/17_15:06:42,Sahana,74.0,38.0,13.0,15.0,28.0,88.0,86.0,92.0,36.0,1.5,Boat Neck,,,Inverted Triangle,Blouse_Pattern2026/03/17_15:06:42.pdf
+2026/03/17_23:25:33,Arina,65.0,45.0,36.0,22.0,28.0,82.0,87.0,80.0,18.0,1.5,Princess Cut,,,Hourglass,Blouse_Pattern2026/03/17_23:25:33.pdf
+2026/03/17_23:26:23,Arina,65.0,45.0,34.0,22.0,28.0,82.0,87.0,80.0,18.0,1.5,Princess Cut,,,Hourglass,Blouse_Pattern2026/03/17_23:26:23.pdf
+2026/03/17_23:28:11,Arina,65.0,45.0,36.0,22.0,28.0,82.0,87.0,80.0,18.0,1.5,Princess Cut,,,Hourglass,Blouse_Pattern2026/03/17_23:28:11.pdf
+2026/03/17_23:28:45,Arina,65.0,49.0,36.0,22.0,28.0,82.0,87.0,80.0,18.0,1.5,Princess Cut,,,Hourglass,Blouse_Pattern2026/03/17_23:28:45.pdf
+2026/03/17_23:32:57,Arina,65.0,49.0,36.0,22.0,28.0,82.0,87.0,80.0,18.0,1.5,Sweetheart Neck,8.0,,Hourglass,Blouse_Pattern2026/03/17_23:32:57.pdf
+2026/03/17_23:33:05,Arina,65.0,49.0,36.0,22.0,28.0,82.0,87.0,80.0,18.0,1.5,Sweetheart Neck,11.41,,Hourglass,Blouse_Pattern2026/03/17_23:33:05.pdf
+2026/03/17_23:36:59,Clara,72.0,43.0,35.0,21.0,20.0,70.0,75.0,95.0,17.0,1.5,Sweetheart Neck,11.41,,Rectangle,Blouse_Pattern2026/03/17_23:36:59.pdf
+2026/03/17_23:38:47,Clara,90.0,43.0,35.0,21.0,20.0,70.0,75.0,95.0,17.0,1.5,Sweetheart Neck,11.41,,Apple,Blouse_Pattern2026/03/17_23:38:47.pdf
+2026/03/17_23:39:36,Clara,65.0,43.0,35.0,21.0,20.0,70.0,75.0,95.0,17.0,1.5,Sweetheart Neck,11.41,,Rectangle,Blouse_Pattern2026/03/17_23:39:36.pdf
+2026/03/17_23:40:20,Clara,80.0,43.0,35.0,21.0,20.0,70.0,75.0,95.0,17.0,1.5,Sweetheart Neck,11.41,,Inverted Triangle,Blouse_Pattern2026/03/17_23:40:20.pdf
+2026/03/17_23:41:15,Clara,75.0,43.0,35.0,21.0,20.0,60.0,65.0,80.0,17.0,1.5,Sweetheart Neck,11.41,,Apple,Blouse_Pattern2026/03/17_23:41:15.pdf
+2026/03/17_23:45:27,Sathya,65.0,44.0,35.0,21.0,30.0,80.0,85.0,90.0,17.0,1.5,Sweetheart Neck,8.0,,Inverted Triangle,Blouse_Pattern2026/03/17_23:45:27.pdf
+2026/03/17_23:46:03,Sathya,65.0,44.0,35.0,21.0,30.0,80.0,85.0,90.0,17.0,1.5,Sweetheart Neck,14.0,,Inverted Triangle,Blouse_Pattern2026/03/17_23:46:03.pdf
+2026/03/18_17:32:18,swathi,80.0,78.0,33.0,16.0,23.0,96.0,94.0,94.0,17.0,1.5,Princess Cut,,,Hourglass,Blouse_Pattern2026/03/18_17:32:18.pdf
+2026/03/18_17:32:45,swathi,80.0,78.0,33.0,16.0,23.0,96.0,94.0,94.0,17.0,1.5,Sweetheart Neck,12.54,,Hourglass,Blouse_Pattern2026/03/18_17:32:45.pdf
+2026/03/18_17:32:54,swathi,80.0,78.0,33.0,16.0,23.0,96.0,94.0,94.0,17.0,1.5,Sweetheart Neck,4.51,,Hourglass,Blouse_Pattern2026/03/18_17:32:54.pdf
+2026/03/18_17:33:08,swathi,80.0,78.0,33.0,16.0,23.0,96.0,94.0,94.0,17.0,1.5,V Neck,,13.09,Hourglass,Blouse_Pattern2026/03/18_17:33:08.pdf
